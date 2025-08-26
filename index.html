@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="utf-8" />
+    <title>AI Design Assistant</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="globals.css" />
+    <link rel="stylesheet" href="styleguide.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container-fluid px-0" data-model-id="1:7014">
+      <header class="hero-section">
+        <div class="container">
+          <div class="row justify-content-center">
+            <div class="col-12 col-lg-8">
+              <section class="text-center py-5">
+                <div class="ai-badge mb-4">
+                  <img class="ai-icon" src="https://c.animaapp.com/totN2JY2/img/ai-1.svg" alt="AI Assistant Icon" />
+                </div>
+                <div class="hero-text">
+                  <h1 class="hero-title mb-2">Hello, Marcus</h1>
+                  <p class="hero-subtitle">Let's Create something together</p>
+                </div>
+              </section>
+              
+              <section class="chat-interface mb-4">
+                <div class="chat-container">
+                  <div class="chat-input-area">
+                    <div class="input-header d-flex align-items-center mb-3">
+                      <img class="ai-small-icon me-2" src="https://c.animaapp.com/totN2JY2/img/ai-2.svg" alt="AI Icon" />
+                      <label for="prompt-input" class="input-label">Start typing to create something new</label>
+                    </div>
+                    <div class="input-controls d-flex justify-content-between align-items-center">
+                      <button class="btn-icon" type="button" aria-label="Add attachment">
+                        <img src="https://c.animaapp.com/totN2JY2/img/plus-4.svg" alt="Plus icon" />
+                      </button>
+                      <div class="d-flex gap-2">
+                        <button class="btn-icon" type="button" aria-label="Voice input">
+                          <img src="https://c.animaapp.com/totN2JY2/img/microphone-1.svg" alt="Microphone icon" />
+                        </button>
+                        <button class="btn-send" type="submit" aria-label="Send message">
+                          <img src="https://c.animaapp.com/totN2JY2/img/arrow-up-1.svg" alt="Send arrow" />
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="quick-actions d-flex flex-wrap gap-2 mt-3">
+                    <button class="btn btn-quick" type="button">Design for me</button>
+                    <button class="btn btn-quick" type="button">Use Branding</button>
+                  </div>
+                </div>
+                
+                <footer class="disclaimer-footer text-center mt-4">
+                  <p class="disclaimer-text mb-2">Disclaimer: AI may make mistake.</p>
+                  <nav class="footer-links d-flex justify-content-center align-items-center gap-3">
+                    <a href="#terms" class="footer-link">See Terms</a>
+                    <div class="separator"></div>
+                    <a href="#feedback" class="footer-link">Feedback</a>
+                  </nav>
+                </footer>
+              </section>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <div class="container my-5">
+        <div class="row g-4">
+          <!-- Tips Section -->
+          <div class="col-12 col-lg-6">
+            <article class="tips-card h-100">
+              <header class="card-header">
+                <h2 class="card-title">Tips</h2>
+              </header>
+              <div class="card-body">
+                <div class="tip-item d-flex gap-3 mb-3">
+                  <div class="tip-icon">
+                    <img src="https://c.animaapp.com/totN2JY2/img/calendar.svg" alt="Calendar icon" />
+                  </div>
+                  <div class="tip-content">
+                    <h3 class="tip-title">Use a specific event or occasion</h3>
+                    <p class="tip-description">Father's Day, Grand Opening, Safety Training</p>
+                  </div>
+                </div>
+                
+                <div class="tip-item d-flex gap-3 mb-3">
+                  <div class="tip-icon">
+                    <img src="https://c.animaapp.com/totN2JY2/img/time.svg" alt="Time icon" />
+                  </div>
+                  <div class="tip-content">
+                    <h3 class="tip-title">Mention time or date if relevant</h3>
+                    <p class="tip-description">This Friday at 2PM</p>
+                  </div>
+                </div>
+                
+                <div class="tip-item d-flex gap-3 mb-3">
+                  <div class="tip-icon">
+                    <img src="https://c.animaapp.com/totN2JY2/img/screen.svg" alt="Screen icon" />
+                  </div>
+                  <div class="tip-content">
+                    <h3 class="tip-title">Say where it will be displayed</h3>
+                    <p class="tip-description">For a digital signage screen in lobby</p>
+                  </div>
+                </div>
+                
+                <div class="tip-item d-flex gap-3 mb-3">
+                  <div class="tip-icon">
+                    <img src="https://c.animaapp.com/totN2JY2/img/emoji-happy.svg" alt="Happy emoji icon" />
+                  </div>
+                  <div class="tip-content">
+                    <h3 class="tip-title">Add style or mood keywords</h3>
+                    <p class="tip-description">Minimal, bold, retro, friendly tone</p>
+                  </div>
+                </div>
+                
+                <div class="tip-item d-flex gap-3">
+                  <div class="tip-icon">
+                    <img src="https://c.animaapp.com/totN2JY2/img/information-3.svg" alt="Information icon" />
+                  </div>
+                  <div class="tip-content">
+                    <h3 class="tip-title">Avoid vague requests like "Make it nice"</h3>
+                    <p class="tip-description">Better: "Design a modern slide for welcome message"</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Prompt Examples Section -->
+          <div class="col-12 col-lg-6">
+            <article class="examples-card h-100">
+              <header class="card-header">
+                <h2 class="card-title">Prompt Examples</h2>
+              </header>
+              <div class="card-body">
+                <div class="example-item mb-4">
+                  <div class="example-details mb-3">
+                    <div class="detail-row d-flex mb-2">
+                      <span class="detail-label">Goal:</span>
+                      <span class="detail-value">Father's Day Promo</span>
+                    </div>
+                    <div class="detail-row d-flex mb-2">
+                      <span class="detail-label">Details:</span>
+                      <span class="detail-value">For an Italian restaurant</span>
+                    </div>
+                    <div class="detail-row d-flex">
+                      <span class="detail-label">Style:</span>
+                      <span class="detail-value">Warm, classic, red-white theme</span>
+                    </div>
+                  </div>
+                  <div class="prompt-box d-flex justify-content-between align-items-start">
+                    <p class="prompt-text">Create a Father's Day poster for an Italian restaurant with a warm, classic design using red and white colors.</p>
+                    <button class="btn-copy" type="button" aria-label="Copy prompt">
+                      <img src="https://c.animaapp.com/totN2JY2/img/copy-2.svg" alt="Copy icon" />
+                    </button>
+                  </div>
+                </div>
+                
+                <div class="example-item">
+                  <div class="example-details mb-3">
+                    <div class="detail-row d-flex mb-2">
+                      <span class="detail-label">Goal:</span>
+                      <span class="detail-value">Safety Training Reminder</span>
+                    </div>
+                    <div class="detail-row d-flex mb-2">
+                      <span class="detail-label">Details:</span>
+                      <span class="detail-value">Friday at 2PM, warehouse</span>
+                    </div>
+                    <div class="detail-row d-flex">
+                      <span class="detail-label">Style:</span>
+                      <span class="detail-value">Bold, clean, easy to read</span>
+                    </div>
+                  </div>
+                  <div class="prompt-box d-flex justify-content-between align-items-start">
+                    <p class="prompt-text">Design a bold slide to remind staff about safety training this Friday at 2PM in the warehouse.</p>
+                    <button class="btn-copy" type="button" aria-label="Copy prompt">
+                      <img src="https://c.animaapp.com/totN2JY2/img/copy-2.svg" alt="Copy icon" />
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- See What AI Can Do Section -->
+        <section class="mt-5">
+          <header class="d-flex justify-content-between align-items-center mb-4">
+            <h2 class="section-title">See What AI Can Do</h2>
+          </header>
+          <div class="row g-3">
+            <div class="col-6 col-md-4 col-lg-3">
+              <article class="gallery-item">
+                <div class="gallery-content">
+                  <p class="gallery-description">Fireworks and flags celebrating Independence Day night</p>
+                </div>
+                <div class="gallery-image-container">
+                  <img class="gallery-image" src="https://c.animaapp.com/totN2JY2/img/image-1825@2x.png" alt="Fireworks and flags celebrating Independence Day night" />
+                  <div class="gallery-icon">
+                    <img src="https://c.animaapp.com/totN2JY2/img/picture.svg" alt="Picture icon" />
+                  </div>
+                </div>
+              </article>
+            </div>
+            
+            <div class="col-6 col-md-4 col-lg-3">
+              <article class="gallery-item">
+                <div class="gallery-content">
+                  <p class="gallery-description">Futuristic fighter with energy weapon in ruins</p>
+                </div>
+                <div class="gallery-image-container">
+                  <img class="gallery-image" src="https://c.animaapp.com/totN2JY2/img/xuan-nguyen-lrahyiujfps-unsplash@2x.png" alt="Futuristic fighter with energy weapon in ruins" />
+                  <div class="gallery-icon">
+                    <img src="https://c.animaapp.com/totN2JY2/img/video-player-1.svg" alt="Video player icon" />
+                  </div>
+                </div>
+              </article>
+            </div>
+            
+            <div class="col-6 col-md-4 col-lg-3">
+              <article class="gallery-item">
+                <div class="gallery-content">
+                  <p class="gallery-description">Christmas characters with gifts and red background</p>
+                </div>
+                <div class="gallery-image-container">
+                  <img class="gallery-image" src="https://c.animaapp.com/totN2JY2/img/image-1828@2x.png" alt="Christmas characters with gifts and red background" />
+                  <div class="gallery-icon">
+                    <img src="https://c.animaapp.com/totN2JY2/img/picture-1.svg" alt="Picture icon" />
+                  </div>
+                </div>
+              </article>
+            </div>
+            
+            <div class="col-6 col-md-4 col-lg-3">
+              <article class="gallery-item featured">
+                <div class="gallery-content">
+                  <p class="gallery-description">Sci-fi explorer walking into glowing city</p>
+                </div>
+                <div class="gallery-image-container">
+                  <img class="gallery-image" src="https://c.animaapp.com/totN2JY2/img/alex-shuper-h6kl0ycncwc-unsplash@2x.png" alt="Sci-fi explorer walking into glowing city" />
+                  <div class="gallery-icon">
+                    <img src="https://c.animaapp.com/totN2JY2/img/square-brackets.svg" alt="Square brackets icon" />
+                  </div>
+                  <img class="pointer" src="https://c.animaapp.com/totN2JY2/img/pointer-1.svg" alt="Pointer" />
+                  <button class="btn-copy-overlay" type="button" aria-label="Copy">
+                    <img src="https://c.animaapp.com/totN2JY2/img/copy-3.svg" alt="Copy icon" />
+                  </button>
+                </div>
+              </article>
+            </div>
+            
+            <div class="col-6 col-md-4 col-lg-3">
+              <article class="gallery-item">
+                <div class="gallery-content">
+                  <p class="gallery-description">Summer sale background with minimal design</p>
+                </div>
+                <div class="gallery-image-container">
+                  <img class="gallery-image" src="https://c.animaapp.com/totN2JY2/img/image-1826@2x.png" alt="Summer sale background with minimal design" />
+                  <div class="gallery-icon">
+                    <img src="https://c.animaapp.com/totN2JY2/img/picture-2.svg" alt="Picture icon" />
+                  </div>
+                </div>
+              </article>
+            </div>
+            
+            <div class="col-6 col-md-4 col-lg-3">
+              <article class="gallery-item">
+                <div class="gallery-content">
+                  <p class="gallery-description">3D modern art inspired by ocean and summer</p>
+                </div>
+                <div class="gallery-image-container">
+                  <img class="gallery-image" src="https://c.animaapp.com/totN2JY2/img/galina-nelyubova-pscyrkaz-ow-unsplash@2x.png" alt="3D modern art inspired by ocean and summer" />
+                  <div class="gallery-icon">
+                    <img src="https://c.animaapp.com/totN2JY2/img/color-swatch.svg" alt="Color swatch icon" />
+                  </div>
+                </div>
+              </article>
+            </div>
+            
+            <div class="col-6 col-md-4 col-lg-3">
+              <article class="gallery-item">
+                <div class="gallery-content">
+                  <p class="gallery-description">Adorable machine character in summer sunset scene</p>
+                </div>
+                <div class="gallery-image-container">
+                  <img class="gallery-image" src="https://c.animaapp.com/totN2JY2/img/justin-ha-er3burkbj2g-unsplash@2x.png" alt="Adorable machine character in summer sunset scene" />
+                  <div class="gallery-icon">
+                    <img src="https://c.animaapp.com/totN2JY2/img/picture-3.svg" alt="Picture icon" />
+                  </div>
+                </div>
+              </article>
+            </div>
+            
+            <div class="col-6 col-md-4 col-lg-3">
+              <article class="gallery-item">
+                <div class="gallery-content">
+                  <p class="gallery-description">Minimal glowing ornament in futuristic Christmas style</p>
+                </div>
+                <div class="gallery-image-container">
+                  <img class="gallery-image" src="https://c.animaapp.com/totN2JY2/img/salvatore-andrea-santacroce-wgicoyahes4-unsplash@2x.png" alt="Minimal glowing ornament in futuristic Christmas style" />
+                  <div class="gallery-icon">
+                    <img src="https://c.animaapp.com/totN2JY2/img/square-brackets-1.svg" alt="Square brackets icon" />
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- Saved Prompts Section -->
+        <section class="mt-5">
+          <header class="d-flex justify-content-between align-items-center mb-4">
+            <h2 class="section-title">Saved Prompts</h2>
+            <a href="#view-all" class="view-all-link">View all</a>
+          </header>
+          <div class="saved-prompts-container">
+            <div class="row g-3">
+              <div class="col-12 col-md-6 col-lg-4">
+                <div class="saved-prompt-item">
+                  <p class="saved-prompt-text">Create a Father's Day poster for an Italian restaurant with a warm, classic design using red and white colors.</p>
+                  <button class="btn-copy" type="button" aria-label="Copy prompt">
+                    <img src="https://c.animaapp.com/totN2JY2/img/copy-7.svg" alt="Copy icon" />
+                  </button>
+                </div>
+              </div>
+              
+              <div class="col-12 col-md-6 col-lg-4">
+                <div class="saved-prompt-item">
+                  <p class="saved-prompt-text">Design a Christmas dinner flyer for an Italian restaurant with cozy elements and traditional red and gold colors.</p>
+                  <button class="btn-copy" type="button" aria-label="Copy prompt">
+                    <img src="https://c.animaapp.com/totN2JY2/img/copy-8.svg" alt="Copy icon" />
+                  </button>
+                </div>
+              </div>
+              
+              <div class="col-12 col-md-6 col-lg-4">
+                <div class="saved-prompt-item">
+                  <p class="saved-prompt-text">Make a Mother's Day brunch poster for an Italian restaurant using soft pastel tones and floral accents.</p>
+                  <button class="btn-copy" type="button" aria-label="Copy prompt">
+                    <img src="https://c.animaapp.com/totN2JY2/img/copy-9.svg" alt="Copy icon" />
+                  </button>
+                </div>
+              </div>
+              
+              <div class="col-12 col-md-6 col-lg-4">
+                <div class="saved-prompt-item">
+                  <p class="saved-prompt-text">Craft a red and white poster for Father's Day dinner at an Italian venue.</p>
+                  <button class="btn-copy" type="button" aria-label="Copy prompt">
+                    <img src="https://c.animaapp.com/totN2JY2/img/copy-7.svg" alt="Copy icon" />
+                  </button>
+                </div>
+              </div>
+              
+              <div class="col-12 col-md-6 col-lg-4">
+                <div class="saved-prompt-item">
+                  <p class="saved-prompt-text">Create an anniversary dinner poster for an Italian restaurant with refined red, white, and candlelit atmosphere.</p>
+                  <button class="btn-copy" type="button" aria-label="Copy prompt">
+                    <img src="https://c.animaapp.com/totN2JY2/img/copy-8.svg" alt="Copy icon" />
+                  </button>
+                </div>
+              </div>
+              
+              <div class="col-12 col-md-6 col-lg-4">
+                <div class="saved-prompt-item">
+                  <p class="saved-prompt-text">Make a pasta festival flyer for an Italian restaurant using bold red and white visuals with playful food illustrations.</p>
+                  <button class="btn-copy" type="button" aria-label="Copy prompt">
+                    <img src="https://c.animaapp.com/totN2JY2/img/copy-9.svg" alt="Copy icon" />
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Seasonal Ideas Section -->
+        <section class="mt-5">
+          <header class="d-flex justify-content-between align-items-center mb-4">
+            <h2 class="section-title">Seasonal Ideas</h2>
+          </header>
+          <div class="row g-3">
+            <div class="col-6 col-md-4 col-lg-3">
+              <article class="seasonal-item">
+                <div class="seasonal-content">
+                  <p class="seasonal-description">Fireworks and flags celebrating Independence Day night</p>
+                </div>
+                <div class="seasonal-image-container">
+                  <img class="seasonal-image" src="https://c.animaapp.com/totN2JY2/img/image-1825-1@2x.png" alt="Fireworks and flags celebrating Independence Day night" />
+                  <div class="seasonal-icon">
+                    <img src="https://c.animaapp.com/totN2JY2/img/picture-5.svg" alt="Picture icon" />
+                  </div>
+                </div>
+              </article>
+            </div>
+            
+            <div class="col-6 col-md-4 col-lg-3">
+              <article class="seasonal-item">
+                <div class="seasonal-content">
+                  <p class="seasonal-description">Futuristic fighter with energy weapon in ruins</p>
+                </div>
+                <div class="seasonal-image-container">
+                  <img class="seasonal-image" src="https://c.animaapp.com/totN2JY2/img/xuan-nguyen-lrahyiujfps-unsplash-1@2x.png" alt="Futuristic fighter with energy weapon in ruins" />
+                  <div class="seasonal-icon">
+                    <img src="https://c.animaapp.com/totN2JY2/img/video-player-3.svg" alt="Video player icon" />
+                  </div>
+                </div>
+              </article>
+            </div>
+            
+            <div class="col-6 col-md-4 col-lg-3">
+              <article class="seasonal-item">
+                <div class="seasonal-content">
+                  <p class="seasonal-description">Christmas characters with gifts and red background</p>
+                </div>
+                <div class="seasonal-image-container">
+                  <img class="seasonal-image" src="https://c.animaapp.com/totN2JY2/img/image-1828-1@2x.png" alt="Christmas characters with gifts and red background" />
+                  <div class="seasonal-icon">
+                    <img src="https://c.animaapp.com/totN2JY2/img/picture-6.svg" alt="Picture icon" />
+                  </div>
+                </div>
+              </article>
+            </div>
+            
+            <div class="col-6 col-md-4 col-lg-3">
+              <article class="seasonal-item featured">
+                <div class="seasonal-content">
+                  <p class="seasonal-description">Sci-fi explorer walking into glowing city</p>
+                </div>
+                <div class="seasonal-image-container">
+                  <img class="seasonal-image" src="https://c.animaapp.com/totN2JY2/img/alex-shuper-h6kl0ycncwc-unsplash-1@2x.png" alt="Sci-fi explorer walking into glowing city" />
+                  <div class="seasonal-icon">
+                    <img src="https://c.animaapp.com/totN2JY2/img/square-brackets-2.svg" alt="Square brackets icon" />
+                  </div>
+                  <img class="pointer" src="https://c.animaapp.com/totN2JY2/img/pointer-1-1.svg" alt="Pointer" />
+                  <button class="btn-copy-overlay" type="button" aria-label="Copy">
+                    <img src="https://c.animaapp.com/totN2JY2/img/copy-13.svg" alt="Copy icon" />
+                  </button>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
